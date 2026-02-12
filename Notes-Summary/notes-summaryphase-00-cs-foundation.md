@@ -1,130 +1,156 @@
-# 📘 Phase — (Write Phase Name)
+# 🔐 Cyber Security Roadmap — Phase 0
 
-Example: Phase 01 — Networking Fundamentals
-
----
-
-## 🧭 Phase Overview
-
-Brief summary of what this phase is about.
-
-Example:
-
-This phase focuses on understanding computer networking architecture, packet transmission, and protocol-level communication required for cyber security analysis.
+### Computer Science Foundation
 
 ---
 
-## 📚 Key Concepts Learned
+## 📌 Phase Objective
 
-* Concept 1
-* Concept 2
-* Concept 3
-* Concept 4
-
-Example:
-
-* OSI Model layers
-* TCP vs UDP
-* DNS resolution
-* HTTP request flow
+The goal of Phase 0 is to build a strong foundation in Computer Science fundamentals required for Cyber Security. This phase focuses on low-level programming, memory management, data structures, and binary logic to understand how systems operate internally and how vulnerabilities arise.
 
 ---
 
-## 🔐 Security Insights
+## 🧠 Programming Fundamentals
 
-Security risks or attacker perspectives learned in this phase.
+Covered core programming concepts using C / C++:
 
-* Risk 1
-* Risk 2
-* Risk 3
+* Syntax & Program Structure
+* Variables & Data Types
+* Input / Output Handling
+* Conditional Statements
+* Loops (for, while, do-while)
+* Functions & Modular Programming
 
-Example:
-
-* MITM attack possible in unsecured networks
-* DNS spoofing risk
-* Packet sniffing exposure
-
----
-
-## 🛠️ Tools Practiced
-
-List tools or platforms used.
-
-* Tool 1
-* Tool 2
-* Tool 3
-
-Example:
-
-* Wireshark
-* Nmap
-* Netstat
+**Outcome:** Ability to write structured programs and solve logical problems efficiently.
 
 ---
 
-## 🧪 Labs / Practice Completed
+## 🧭 Pointers & Memory Management
 
-Mention hands-on labs done.
+Learned how memory works at low level:
 
-* Lab 1
-* Lab 2
-* Lab 3
+* Pointer Declaration & Dereferencing
+* Memory Addressing
+* Dynamic Memory Allocation (malloc, calloc, realloc, free)
+* Null Pointer & Dangling Pointer Risks
 
-Example:
-
-* Packet capture lab
-* Port scanning lab
-* Traffic filtering lab
+**Security Insight:** Foundation for understanding memory corruption and pointer-based vulnerabilities.
 
 ---
 
-## 💡 Practical Learnings
+## 🧱 Stack vs Heap Architecture
 
-Write real-world understanding gained.
+Explored runtime memory segmentation:
 
-Example:
+**Stack:**
 
-* Learned how attackers scan open ports before exploitation
-* Understood importance of encrypted communication
+* Stores local variables & function calls
+* Automatic allocation & deallocation
 
----
+**Heap:**
 
-## ⚠️ Challenges Faced
+* Dynamic memory allocation
+* Manual memory management
 
-Problems encountered while learning.
+Also covered:
 
-* Challenge 1
-* Challenge 2
+* Stack Frame Structure
+* Function Call Memory Flow
+* Segmentation Fault Root Causes
+* Memory Lifecycle
 
-Example:
-
-* Difficulty understanding subnetting
-* Packet filtering confusion
-
----
-
-## 🚀 Improvements / Next Focus
-
-What to improve or revise.
-
-* Improve lab speed
-* Practice more scanning
-* Deep dive protocol analysis
+**Security Insight:** Critical for buffer overflow and exploit development understanding.
 
 ---
 
-## 📊 Phase Completion Reflection
+## 🧩 Basic Data Structures
 
-Short personal reflection.
+Implemented foundational data structures:
 
-Example:
+* Arrays
+* Linked Lists
+* Stack
+* Queue
 
-This phase built my fundamental understanding of network communication and attack surfaces, preparing me for ethical hacking and pentesting phases.
+Also introduced:
+
+* Time Complexity (Big O Basics)
+
+**Outcome:** Ability to manage dynamic data and optimize program performance.
 
 ---
 
-## 🔗 Related Repository
+## 🔢 Bitwise Operations & Binary Manipulation
 
-Add repo link here:
+Studied bit-level computation:
 
-`(Add GitHub Repo Link)`
+* AND, OR, XOR, NOT
+* Left Shift & Right Shift
+* Bit Masking
+* Bit Set / Clear / Toggle / Extract
+
+**Security Applications:**
+
+* Permission Systems
+* Encryption Logic
+* Packet Flag Analysis
+* Exploit Payload Crafting
+
+---
+
+## 🧪 Practical Implementation
+
+Hands-on work included:
+
+* Multiple C programming modules
+* Practice problem solving
+* Dynamic linked list project
+* Memory allocation exercises
+
+---
+
+## 🛠️ Skills Acquired
+
+* Strong C / C++ Programming
+* Pointer & Dynamic Memory Handling
+* Stack vs Heap Understanding
+* Data Structure Implementation
+* Binary Logic & Bit Manipulation
+
+---
+
+## 🔐 Cyber Security Relevance
+
+Phase 0 builds the technical base for:
+
+* Buffer Overflow Analysis
+* Memory Exploitation
+* Malware Behavior Study
+* Reverse Engineering Basics
+* Secure Coding Practices
+
+---
+
+## 📊 Phase Completion Status
+
+**Status:** ✅ Completed
+**Foundation Level:** Strong
+**Ready For:** Networking & System Security Learning
+
+---
+
+## 🚀 Next Learning Phase
+
+**Phase 1 — Networking Foundation**
+
+Focus Areas:
+
+* OSI Model
+* TCP/IP Protocol
+* Packet Transmission
+* Ports & Services
+* Network Security Basics
+
+---
+
+> This document summarizes the foundational knowledge gained in Phase 0 as part of the Cyber Security professional development roadmap.

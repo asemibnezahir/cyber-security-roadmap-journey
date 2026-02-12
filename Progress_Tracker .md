@@ -8,16 +8,16 @@ This document tracks my phase-wise learning progress, lab completion, and practi
 
 | Phase   | Domain                        | Status        | Completion % | Start Date | End Date |
 | ------- | ----------------------------- | ------------- | ------------ | ---------- | -------- |
-| Phase 0 | CS Foundation                 | ⏳ In Progress | 10%          | 2026       | —        |
-| Phase 1 | Networking                    | ⏳ Pending     | 0%           | —          | —        |
-| Phase 2 | Linux                         | ⏳ Pending     | 0%           | —          | —        |
-| Phase 3 | Security Fundamentals         | ⏳ Pending     | 0%           | —          | —        |
-| Phase 4 | Ethical Hacking               | ⏳ Pending     | 0%           | —          | —        |
-| Phase 5 | Web Security                  | ⏳ Pending     | 0%           | —          | —        |
-| Phase 6 | Malware & Reverse Engineering | ⏳ Pending     | 0%           | —          | —        |
-| Phase 7 | Exploit Development           | ⏳ Pending     | 0%           | —          | —        |
-| Phase 8 | Cloud & DevSecOps             | ⏳ Pending     | 0%           | —          | —        |
-| Phase 9 | Industry Preparation          | ⏳ Pending     | 0%           | —          | —        |
+| Phase 0 | CS Foundation                 | ✅ Completed | 100%          | 15-10-2025       | 12-02-2026        |
+| Phase 1 | Networking                    | ⏳ In Progress     | 0%           | 13-02-2026          | —        |
+| Phase 2 | Linux                         | 🔜 Upcoming     | 0%           | —          | —        |
+| Phase 3 | Security Fundamentals         | 🔜 Upcoming     | 0%           | —          | —        |
+| Phase 4 | Ethical Hacking               | 🔜 Upcoming     | 0%           | —          | —        |
+| Phase 5 | Web Security                  | 🔜 Upcoming     | 0%           | —          | —        |
+| Phase 6 | Malware & Reverse Engineering | 🔜 Upcoming     | 0%           | —          | —        |
+| Phase 7 | Exploit Development           | 🔜 Upcoming     | 0%           | —          | —        |
+| Phase 8 | Cloud & DevSecOps             | 🔜 Upcoming     | 0%           | —          | —        |
+| Phase 9 | Industry Preparation          | 🔜 Upcoming     | 0%           | —          | —        |
 
 ---
 
@@ -27,11 +27,11 @@ This document tracks my phase-wise learning progress, lab completion, and practi
 
 | Topic                  | Status |
 | ---------------------- | ------ |
-| C / C++ Basics         | ⏳      |
-| Memory Management      | ⏳      |
-| Stack vs Heap          | ⏳      |
-| Data Structures Basics | ⏳      |
-| Bitwise Operations     | ⏳      |
+| C / C++ Basics         | ✅      |
+| Memory Management      | ✅      |
+| Stack vs Heap          | ✅      |
+| Data Structures Basics | ✅      |
+| Bitwise Operations     | ✅      |
 
 ---
 

@@ -22,7 +22,7 @@ My goal is to build strong practical expertise in Offensive Security, Cloud Secu
 
 | Phase   | Domain                        | Status        |
 | ------- | ----------------------------- | ------------- |
-| Phase 0 | CS Foundation                 | ⏳ In Progress |
+| Phase 0 | CS Foundation                 | ✅ Completed |
 | Phase 1 | Networking                    | ⏳ Pending     |
 | Phase 2 | Linux                         | ⏳ Pending     |
 | Phase 3 | Security Fundamentals         | ⏳ Pending     |
@@ -56,7 +56,7 @@ Repositories will be updated and linked progressively as I advance through each 
 
 Core programming, memory management, and data structure security fundamentals.
 
-🔗 Repository: *(Add Link Here)*
+🔗 Repository: [Phase-0](../Phase-0/)
 
 ---
 
